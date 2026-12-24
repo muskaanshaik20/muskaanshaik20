@@ -1,32 +1,29 @@
-# Hi 👋, I'm Muskaan Shaik
+# Hi, I'm Muskaan Shaik 👋
 
 ### Aspiring Python Full Stack Developer | GenAI Enthusiast
 
-I'm a passionate beginner developer interested in building real-world applications and learning new technologies.
+I'm a recent graduate passionate about software development, Python programming, and building real-world applications.
 
-- 🌱 Currently learning Python Full Stack Development
-- 🤖 Exploring Generative AI
-- ☁️ Learning Microsoft Azure
-- 💻 Interested in software development
-- 🎯 Goal: Become a skilled Software Developer
+### 👩‍💻 About Me
+- 🌱 Currently learning Python Full Stack Development, GenAI, and Azure Cloud.
+- 💻 Building practical projects to improve my programming skills.
+- 🎯 Goal: Become a skilled software developer.
 
-### 🛠️ Technologies I'm Learning
+### 🛠️ Technical Skills
+- **Programming:** Python, SQL
+- **Frontend:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub
+- **Cloud:** Microsoft Azure
 
-- Python
-- HTML & CSS
-- SQL
-- Git & GitHub
-- Microsoft Azure
-- Generative AI
-
-### 📌 My Goals
-
-- Build real-world projects
-- Improve my programming skills
-- Contribute to open-source projects
-- Get my first software developer job
+### 🚀 My Projects
+1. [Python Calculator](https://github.com/muskaanshaik20/python-calculator)
+2. [Student Management System](https://github.com/muskaanshaik20/student-management-system)
+3. [Python To-Do List](https://github.com/muskaanshaik20/python-todo-list)
+4. [Python Weather Application](https://github.com/muskaanshaik20/python-weather-app)
 
 ### 📫 Connect With Me
+- [GitHub Profile](https://github.com/muskaanshaik20)
 
-- GitHub: https://github.com/muskaanshaik20
+---
 
+⭐ *Thanks for visiting my profile!*
