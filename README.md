@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Muskaan Shaik
 
-<!--
-**muskaanshaik20/muskaanshaik20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Python Full Stack Developer | GenAI Enthusiast
 
-Here are some ideas to get you started:
+I'm a passionate beginner developer interested in building real-world applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Python Full Stack Development
+- 🤖 Exploring Generative AI
+- ☁️ Learning Microsoft Azure
+- 💻 Interested in software development
+- 🎯 Goal: Become a skilled Software Developer
+
+### 🛠️ Technologies I'm Learning
+
+- Python
+- HTML & CSS
+- SQL
+- Git & GitHub
+- Microsoft Azure
+- Generative AI
+
+### 📌 My Goals
+
+- Build real-world projects
+- Improve my programming skills
+- Contribute to open-source projects
+- Get my first software developer job
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/muskaanshaik20
+
